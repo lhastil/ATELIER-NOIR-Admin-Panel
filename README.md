@@ -1,4 +1,4 @@
-# ATELIER NOIR: Luxury Perfume Admin Panel
+# ATELIER NOIR: Admin Panel
 
 An admin panel for managing a luxury perfume store: product catalog, categories, orders, customers, messages and store analytics. Built as a portfolio project with Laravel and server-rendered Blade views.
 
