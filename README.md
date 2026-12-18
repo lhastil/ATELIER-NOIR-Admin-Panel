@@ -83,8 +83,8 @@ Every account has one of three roles. Each section of the panel is protected by 
 ## Local setup
 
 ```bash
-git clone https://github.com/lhastil/ATELIER-NOIR-luxury-perfume-dashboard-.git
-cd ATELIER-NOIR-luxury-perfume-dashboard-
+git clone https://github.com/lhastil/ATELIER-NOIR-Admin-Panel.git
+cd ATELIER-NOIR-Admin-Panel
 
 composer install
 npm install
